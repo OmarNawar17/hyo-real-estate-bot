@@ -1,0 +1,13 @@
+{
+  "_warning": "DEMO DATA. Every project, price and date here is made up. Replace with real company data.",
+  "company": "H.Y.O Real Estate",
+  "projects": [
+    {"name": "Demo Gardens", "name_ar": "ديمو جاردنز", "location": "New Cairo (example)",
+     "units": [{"type": "apartment", "area_m2": 120, "rooms": 2, "price_from_egp": 3000000},
+               {"type": "apartment", "area_m2": 165, "rooms": 3, "price_from_egp": 4200000}],
+     "payment": "10% down, 7 years", "delivery": "2029"},
+    {"name": "Demo Heights", "name_ar": "ديمو هايتس", "location": "6th of October (example)",
+     "units": [{"type": "townhouse", "area_m2": 220, "rooms": 4, "price_from_egp": 7500000}],
+     "payment": "15% down, 6 years", "delivery": "2028"}
+  ]
+}

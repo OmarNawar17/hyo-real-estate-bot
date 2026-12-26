@@ -1,0 +1,6 @@
+[
+  {"id": "demo-1", "approved": false, "publish_at": "2026-12-26T12:00:00+02:00",
+   "platforms": ["facebook", "instagram"],
+   "image_url": "https://example.com/replace-with-a-public-jpg.jpg",
+   "caption": "مثال تجريبي: شقق ٢ و٣ غرف في ديمو جاردنز. ابعتلنا للتفاصيل."}
+]
